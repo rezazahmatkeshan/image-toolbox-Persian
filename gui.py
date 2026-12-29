@@ -1,5 +1,4 @@
-"""Simple GUI for Image Processing Toolbox (Project 1).
-
+"""
 Run:
     python gui.py
 
